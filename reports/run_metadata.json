@@ -1,6 +1,6 @@
 {
-  "run_date": "2026-12-21",
-  "commit": "b272597e1daea33959ccf5193f3d9666b582e286",
+  "run_date": "2026-12-28",
+  "commit": "e5680891d5098af6168c232d1e2f9d355b8bb033",
   "datasets": {
     "hospital_general_info": {
       "title": "Hospital General Information",
@@ -16,7 +16,7 @@
         {
           "check": "Freshness",
           "status": "PASS",
-          "value": "56 days",
+          "value": "63 days",
           "detail": "CMS last published 2026-10-26"
         },
         {
@@ -41,7 +41,7 @@
         {
           "check": "Freshness",
           "status": "PASS",
-          "value": "63 days",
+          "value": "70 days",
           "detail": "CMS last published 2026-10-19"
         },
         {
@@ -91,7 +91,7 @@
         {
           "check": "Freshness",
           "status": "PASS",
-          "value": "63 days",
+          "value": "70 days",
           "detail": "CMS last published 2026-10-19"
         },
         {
@@ -116,7 +116,7 @@
         {
           "check": "Freshness",
           "status": "PASS",
-          "value": "63 days",
+          "value": "70 days",
           "detail": "CMS last published 2026-10-19"
         },
         {
@@ -141,7 +141,7 @@
         {
           "check": "Freshness",
           "status": "PASS",
-          "value": "63 days",
+          "value": "70 days",
           "detail": "CMS last published 2026-10-19"
         },
         {
